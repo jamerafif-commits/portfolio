@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Rafif</title>
+>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: #020617;
+        }
+
+        header h1 {
+            color: #6366f1;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 50px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h2 {
+            font-size: 40px;
+        }
+
+        .hero-text span {
+            color: #6366f1;
+        }
+
+        .btn {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #6366f1;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .hero-img img {
+            width: 250px;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(99,102,241,0.6);
+        }
+
+        .about, .projects, .contact {
+            padding: 50px;
+        }
+
+        .projects .card {
+            background: #1e293b;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Rafif.dev</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Project</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Halo, Saya <span>Rafif</span></h2>
+        <p>Web Developer | Frontend & Backend</p>
+        <button class="btn">Hubungi Saya</button>
+    </div>
+
+    <div class="hero-img">
+        <img src="foto.jpg" alt="Foto Rafif">
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>Tentang Saya</h2>
+    <p>Saya adalah seorang developer yang suka membuat website modern dan responsif.</p>
+</section>
+
+<section id="projects" class="projects">
+    <h2>Project Saya</h2>
+
+    <div class="card">
+        <h3>Website Toko Online</h3>
+        <p>Menggunakan HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="card">
+        <h3>Dashboard Admin</h3>
+        <p>Menggunakan PHP & MySQL</p>
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: rafif@email.com</p>
+</section>
+
+<footer>
+    <p>© 2026 Rafif. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
